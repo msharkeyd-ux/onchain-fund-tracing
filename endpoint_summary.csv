@@ -1,0 +1,7 @@
+endpoint,category,poison,haircut,fifo
+Fogbank Mixer,mixer,150000.0,123057.46,30000.0
+Halyard OTC,otc_broker,212084.91,147064.27,212084.91
+Kestrel Exchange,exchange_deposit,455770.97,283822.48,316330.55
+Northwind Exchange,exchange_deposit,377915.07,257191.14,217915.07
+Still on-chain (unhosted wallets),unspent,,109195.02,143775.28
+Swap and bridge fees,fees,2078.44,1294.31,1518.86
