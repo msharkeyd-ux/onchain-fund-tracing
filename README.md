@@ -2,6 +2,8 @@
 
 **Live walkthrough:** https://msharkeyd-ux.github.io/onchain-fund-tracing/
 
+![Interactive walkthrough: where the victim funds went under each tracing rule](screenshot.png)
+
 Six victims of a fictional pig-butchering ring lost $921,625. The ring consolidated their payments, mixed them with $420,000 from an unattributed source, and laundered the result three ways: an 8-hop peel chain into an exchange and an OTC desk, a swap to ETH bridged to a second chain, and a mixer.
 
 This repo traces every dollar, shows how much reached services that can receive a freeze request, and drafts the freeze letters. The interesting part is the judgment call: the answer to "how much can we freeze?" depends on the tracing rule, and picking the wrong one gets a request dismissed.
